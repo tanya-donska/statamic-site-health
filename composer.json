@@ -1,8 +1,8 @@
 {
-    "name": "alexhalchenko/site-health",
+    "name": "dnsk-work/site-health",
     "description": "A plain-English site health dashboard for the Statamic control panel (disk, cache, debug, environment, optimisation).",
     "type": "statamic-addon",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "license": "MIT",
     "keywords": [
         "statamic",
@@ -19,7 +19,7 @@
     },
     "authors": [
         {
-            "name": "Tanya Donska"
+            "name": "dnsk.work"
         }
     ],
     "require": {
@@ -29,18 +29,18 @@
     },
     "autoload": {
         "psr-4": {
-            "Alexhalchenko\\SiteHealth\\": "src"
+            "DnskWork\\SiteHealth\\": "src"
         }
     },
     "extra": {
         "statamic": {
             "name": "Site Health",
             "description": "A control-panel health dashboard (cache, disk space, debug mode, environment, optimisation).",
-            "developer": "Tanya Donska"
+            "developer": "dnsk.work"
         },
         "laravel": {
             "providers": [
-                "Alexhalchenko\\SiteHealth\\ServiceProvider"
+                "DnskWork\\SiteHealth\\ServiceProvider"
             ]
         }
     }

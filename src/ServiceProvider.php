@@ -1,6 +1,6 @@
 <?php
 
-namespace Alexhalchenko\SiteHealth;
+namespace DnskWork\SiteHealth;
 
 use Spatie\Health\Checks\Checks\CacheCheck;
 use Spatie\Health\Checks\Checks\DebugModeCheck;

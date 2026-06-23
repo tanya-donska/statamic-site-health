@@ -5,8 +5,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=15&duration=3600&pause=1200&color=111111&center=true&vCenter=true&width=640&lines=Plain-English+health+checks+for+your+Statamic+control+panel" alt="" />
 
 <p>
-  <a href="https://packagist.org/packages/alexhalchenko/site-health"><img src="https://img.shields.io/packagist/v/alexhalchenko/site-health?style=flat-square&color=111111&label=packagist" alt="Packagist"></a>
-  <a href="https://packagist.org/packages/alexhalchenko/site-health"><img src="https://img.shields.io/packagist/dt/alexhalchenko/site-health?style=flat-square&color=111111" alt="Downloads"></a>
+  <a href="https://packagist.org/packages/dnsk-work/site-health"><img src="https://img.shields.io/packagist/v/dnsk-work/site-health?style=flat-square&color=111111&label=packagist" alt="Packagist"></a>
+  <a href="https://packagist.org/packages/dnsk-work/site-health"><img src="https://img.shields.io/packagist/dt/dnsk-work/site-health?style=flat-square&color=111111" alt="Downloads"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-111111?style=flat-square" alt="MIT"></a>
   <img src="https://img.shields.io/badge/PHP-%5E8.3-111111?style=flat-square" alt="PHP ^8.3">
   <img src="https://img.shields.io/badge/Statamic-%5E6.0-111111?style=flat-square" alt="Statamic ^6.0">
@@ -47,7 +47,7 @@ surfaced inside Statamic as a CP **Utility** plus a top-level **Tools** nav link
 ## Installation
 
 ```bash
-composer require alexhalchenko/site-health
+composer require dnsk-work/site-health
 ```
 
 The addon auto-registers. Open the control panel and you'll find **Site Health** under
